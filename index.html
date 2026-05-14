@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mini CRM Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>Future CRM</h2>
+
+        <ul>
+
+            <li><i class="fa-solid fa-house"></i> Dashboard</li>
+
+            <li><i class="fa-solid fa-users"></i> Leads</li>
+
+            <li><i class="fa-solid fa-chart-line"></i> Analytics</li>
+
+            <li><i class="fa-solid fa-gear"></i> Settings</li>
+
+        </ul>
+
+    </div>
+
+    <div class="main-content">
+
+        <header>
+
+            <h1>Client Lead Management System</h1>
+
+            <p>Manage client leads efficiently.</p>
+
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+
+                <h2 id="totalLeads">0</h2>
+
+                <p>Total Leads</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2 id="newLeads">0</h2>
+
+                <p>New Leads</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <h2 id="convertedLeads">0</h2>
+
+                <p>Converted</p>
+
+            </div>
+
+        </section>
+
+        <section class="form-section">
+
+            <h2>Add New Lead</h2>
+
+            <form id="leadForm">
+
+                <input
+                type="text"
+                id="name"
+                placeholder="Client Name"
+                required>
+
+                <input
+                type="email"
+                id="email"
+                placeholder="Client Email"
+                required>
+
+                <select id="status">
+
+                    <option value="New">New</option>
+
+                    <option value="Contacted">Contacted</option>
+
+                    <option value="Converted">Converted</option>
+
+                </select>
+
+                <textarea
+                id="notes"
+                placeholder="Notes / Follow-up">
+                </textarea>
+
+                <button type="submit">
+                    Add Lead
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="table-section">
+
+            <h2>Lead List</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <th>Email</th>
+
+                        <th>Status</th>
+
+                        <th>Notes</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="leadTableBody">
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
